@@ -194,7 +194,7 @@ export const projects = [
       'Live dashboard with stage status, on-time rate, average delay per process, overdue counts and reviewer exceptions, plus workflow diagrams in Reports',
       'Google Workspace sign-in limited to the company domain, role-based access, and an audit trail of every action',
     ],
-    live: 'https://fms-engine.onrender.com/',
+    live: 'https://fms-engine.scheduleapp.workers.dev/',
     stack: ['React', 'TypeScript', 'Vite', 'Node.js', 'Express', 'PostgreSQL', 'Nodemailer'],
     shots: [
       ['images/shots/fms-dashboard.webp', 'Dashboard'],
@@ -217,7 +217,7 @@ export const projects = [
       'Low-stock and reorder alerts, purchase suggestions, and login with admin and staff roles',
     ],
     stack: ['React', 'Node.js', 'Express', 'PostgreSQL', 'Recharts', 'JWT'],
-    live: 'https://stockpulse-bnym.onrender.com/',
+    live: 'https://stockpulse.scheduleapp.workers.dev/',
     shots: [
       ['images/shots/stockpulse-dashboard.webp', 'Dashboard'],
       ['images/shots/stockpulse-products.webp', 'Products'],
@@ -372,7 +372,7 @@ export const projects = [
       'Runs on sample data with zero keys, saves snapshots to PostgreSQL, and has a 3D hero in a dark theme',
     ],
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'React Three Fiber', 'Node.js', 'Express', 'PostgreSQL'],
-    live: 'https://parscore-9q96.onrender.com/',
+    live: 'https://parscore.scheduleapp.workers.dev/',
     shots: [
       ['images/shots/parscore-preview.webp', 'Dashboard'],
     ],
@@ -381,9 +381,9 @@ export const projects = [
 
 // Every other repository, shown under "View all projects". "desc" is the short description shown on each tile.
 export const repos = [
-  { title: 'FMS Engine Operations Workflow System', repo: 'fms-engine', url: 'https://fms-engine.onrender.com/', group: 'web', live: true, desc: 'Turns a multi-step plant process into tracked stages, where each stage unlocks only after sign-off.' },
-  { title: 'ParScore', repo: 'parscore', url: 'https://parscore-9q96.onrender.com/', group: 'web', live: true, desc: 'Scores every video against its own channel and writes an AI report your team can act on.' },
-  { title: 'StockPulse Inventory & Reorder Dashboard', repo: 'stockpulse', url: 'https://stockpulse-bnym.onrender.com/', group: 'web', live: true, desc: 'Track stock across warehouses, get low-stock alerts and see what to reorder.' },
+  { title: 'FMS Engine Operations Workflow System', repo: 'fms-engine', url: 'https://fms-engine.scheduleapp.workers.dev/', group: 'web', live: true, desc: 'Turns a multi-step plant process into tracked stages, where each stage unlocks only after sign-off.' },
+  { title: 'ParScore', repo: 'parscore', url: 'https://parscore.scheduleapp.workers.dev/', group: 'web', live: true, desc: 'Scores every video against its own channel and writes an AI report your team can act on.' },
+  { title: 'StockPulse Inventory & Reorder Dashboard', repo: 'stockpulse', url: 'https://stockpulse.scheduleapp.workers.dev/', group: 'web', live: true, desc: 'Track stock across warehouses, get low-stock alerts and see what to reorder.' },
   { title: 'ERP Business Management System', repo: 'ERP---Business-Management-System.github.io', group: 'web', live: true, desc: 'One app for buying, stock, sales, accounts and staff, instead of many spreadsheets.' },
   { title: 'Portfolio Website (v1)', repo: 'Gurwinder-portfolio.github.io', group: 'web', live: true, desc: 'The first version of this portfolio, before the current v2 rebuild.' },
   { title: 'Project Management Application', repo: 'Project-Management-Application.github.io', group: 'web', live: true, desc: 'A Kanban board where each task glows by how urgent it is.' },
